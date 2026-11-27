@@ -1,9 +1,14 @@
+<p align="center">
+  <img src="./public/picture.jpg" alt="NetWise Project Preview" width="100%">
+</p>
+    <h1 align="center">NetWise</h1>
+<p align="center">
+  A web-based networking tool designed to simplify IPv4 subnetting and network calculations.
+</p>
 
-# NetWise
-
-A web-based networking tool designed to simplify IPv4 subnetting and network calculations.
-
-NetWise provides useful subnetting calculators with clear and organized results, making network computations easier to understand.
+<p align="center">
+  NetWise provides useful subnetting calculators with clear and organized results, making network computations easier to understand.
+</p>
 
 ## Features
 
@@ -14,12 +19,15 @@ NetWise provides useful subnetting calculators with clear and organized results,
 - **Dark Mode** – Switch between light and dark themes.
 - **Responsive Interface** – Use the application on different screen sizes.
 
-## Built With
+## <p align="center">Built With</p>
 
-- TypeScript
-- Vite
-- CSS
-- Lucide React
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/Lucide_React-F56565?style=for-the-badge&logo=lucide&logoColor=white" alt="Lucide React">
+</p>
 
 ## Installation
 
@@ -57,8 +65,10 @@ npm run build
 
 ## Project
 
-**NetWise**  
-Developed by [Syntaxdevv](https://github.com/Syntaxdevv)
+<p align="center">
+  <strong>NetWise</strong><br>
+  Developed by <a href="https://github.com/Syntaxdevv">Syntaxdevv</a>
+</p>
 
 ## 📄 License
 
