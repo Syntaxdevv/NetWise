@@ -1,37 +1,53 @@
 import { useEffect, useState } from "react";
 import Home from "./pages/Home";
-import owl from "./assets/Netwiseowl.gif";
 import "./App.css";
 
 function App() {
   const [loading, setLoading] = useState(true);
+  const [exiting, setExiting] = useState(false);
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
+      setExiting(true);
+    }, 2000);
+
+    const finishTimer = window.setTimeout(() => {
       setLoading(false);
     }, 2500);
 
-    return () => window.clearTimeout(timer);
+    return () => {
+      window.clearTimeout(timer);
+      window.clearTimeout(finishTimer);
+    };
   }, []);
 
   return (
     <>
       {loading && (
-        <div className="loading-screen">
+        <div className={`loading-screen ${exiting ? "loading-exit" : ""}`}>
           <div className="loading-content">
-            <img src={owl} alt="NETWISE Animated Owl" className="loading-owl" />
+            <div className="network-loader">
+              <span className="network-line line-1" />
+              <span className="network-line line-2" />
+              <span className="network-line line-3" />
+              <span className="network-line line-4" />
 
-            <h1 className="loading-logo">
-              NET<span>WISE</span>
-            </h1>
-
-            <p className="loading-subtitle">SMART NETWORK CALCULATOR</p>
-
-            <div className="loading-progress">
-              <div className="loading-progress-bar"></div>
+              <span className="network-node node-1" />
+              <span className="network-node node-2" />
+              <span className="network-node node-3" />
+              <span className="network-node node-4" />
+              <span className="network-node node-5" />
             </div>
 
-            <p className="loading-message">Please wait...</p>
+            <h1 className="loading-text">
+              LOADING<span className="loading-dots">....</span>
+            </h1>
+
+            <p className="loading-subtitle">Welcome to Netwise!!</p>
+
+            <div className="loading-progress">
+              <div className="loading-progress-bar" />
+            </div>
           </div>
         </div>
       )}

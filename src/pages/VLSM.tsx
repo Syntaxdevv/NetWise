@@ -166,7 +166,6 @@ function VLSM() {
         };
       });
 
-      // VLSM allocates the largest host requirement first.
       const sortedRequirements = [...preparedRequirements].sort(
         (a, b) => b.hosts - a.hosts,
       );

@@ -39,7 +39,7 @@ function CalculatorForm({
         </span>
 
         <div>
-          <h2>Configuration</h2>
+          <h2>Subneting Configuration</h2>
           <p>Enter your network details.</p>
         </div>
       </div>

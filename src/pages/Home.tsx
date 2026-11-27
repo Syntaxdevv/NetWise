@@ -9,11 +9,8 @@ import IPConverter from "../components/IPConverter";
 import CIDRCalculator from "../components/CIDRCalculator";
 import BinaryConverter from "../components/binary";
 import VLSM from "./VLSM";
-
 import { calculateSubnets } from "../utils/subnetCalculator";
-
 import type { CalculationMode, CalculationResult } from "../types/subnet";
-
 import "../css/Home.css";
 
 type CalculatorType = "subnetting" | "vlsm" | "ipv4" | "more-tools";
@@ -21,15 +18,10 @@ type CalculatorType = "subnetting" | "vlsm" | "ipv4" | "more-tools";
 function Home() {
   const [selectedCalculator, setSelectedCalculator] =
     useState<CalculatorType>("subnetting");
-
   const [mode, setMode] = useState<CalculationMode>("regular");
-
   const [network, setNetwork] = useState("192.168.10.0/24");
-
   const [required, setRequired] = useState("26");
-
   const [results, setResults] = useState<CalculationResult | null>(null);
-
   const [error, setError] = useState("");
 
   function handleCalculate() {
@@ -82,7 +74,6 @@ function Home() {
     <div className="app">
       <Navbar />
 
-      {/* MAIN NAVIGATION */}
       <div className="calculator-selector-wrap">
         <div className="calculator-selector">
           <button
@@ -131,9 +122,7 @@ function Home() {
         </div>
       </div>
 
-      {/* MAIN CONTENT */}
       <main className="main-container">
-        {/* MORE TOOLS */}
         {selectedCalculator === "more-tools" ? (
           <>
             <div className="page-top">
