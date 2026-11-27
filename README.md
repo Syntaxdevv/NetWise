@@ -63,13 +63,6 @@ To build the project for production:
 npm run build
 ```
 
-## Project
-
-<p align="center">
-  <strong>NetWise</strong><br>
-  Developed by <a href="https://github.com/Syntaxdevv">Syntaxdevv</a>
-</p>
-
 ## 📄 License
 
 NETWISE is a personal networking calculator project. Feel free to explore the code, but please don't copy or reuse the original design without permission. Thanks for respecting my work!
